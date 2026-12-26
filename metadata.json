@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix سبايدر نت",
+  "description": "نظام سبايدر نت الذكي للإدارة المالية والمحاسبية لمزودي خدمات الإنترنت (قيد مزدوج، مخزون، نقاط بيع، شركاء، وتقارير مالية).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
